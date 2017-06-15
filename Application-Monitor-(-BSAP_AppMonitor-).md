@@ -1,7 +1,7 @@
 # Application Monitor ( BSAP_AppMonitor )
 ***
 
-Application Monitor ( BSAP_AppMonitor ) is the process that is ran from the BSApplicationProfiler process when a process is detected.  This is the main process that will gather statistics and logs from the application that it is set to monitor.
+Application Monitor ( BSAP_AppMonitor ) is the process that is ran from the [Application Profiler ( BSApplicationProfiler )](https://github.com/burnsoftnet/BSApplicationProfiler/wiki/BSApplicationProfiler) process when a process is detected.  This is the main process that will gather statistics and logs from the application that it is set to monitor.
 
 **Switches**
 
